@@ -1,0 +1,1 @@
+Head [here](https://starhash.github.io/sheepydoc/) to read the Sheepydoc documentation.
